@@ -1,0 +1,9 @@
+• Al ejecutar node server.js: Se inicia el servidor y queda activo esperando conexiones.
+• Mensaje en la terminal: Servidor corriendo en el puerto 3000.
+• Al visitar la ruta /estado: Aparece el mensaje de confirmación:
+{
+      "estado": "Servidor funcionando",
+        "servicio": "API comunitaria"
+}
+
+}

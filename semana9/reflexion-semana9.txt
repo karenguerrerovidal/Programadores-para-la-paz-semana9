@@ -1,0 +1,9 @@
+Reflexión
+ 
+ Es importante que funcionen estables y seguras porque:
+  
+  - Estabilidad: Garantiza que no se corten los servicios, se pueda acceder cuando se necesite y no se pierda información.
+
+  - Seguridad: Protege los datos personales y evita fraudes o robos de información.
+   
+   En resumen, así la tecnología es confiable y ayuda al desarrollo de la comunidad sin riesgos.

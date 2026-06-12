@@ -1,0 +1,5 @@
+• express: Herramienta que facilita crear y gestionar el servidor web.
+• app: Es la instancia principal que recibe y responde las solicitudes.
+• puerto: Número por el cual el servidor recibe las conexiones.
+• ruta /estado: Dirección que sirve para verificar que el servidor funciona.
+• listen: Función que activa el servidor para que empiece a escuchar peticiones.
